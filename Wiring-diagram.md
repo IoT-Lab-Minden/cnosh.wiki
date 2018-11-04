@@ -3,4 +3,4 @@ Currently not complete.
 
 ![wiring diagram](https://raw.githubusercontent.com/IoT-Lab-Minden/cnosh/master/doc/img/wiring_diagram.png)
 
-Click [here](https://raw.githubusercontent.com/IoT-Lab-Minden/cnosh/master/doc/img/wiring_diagram.png) for a larger view
+Click [here](https://raw.githubusercontent.com/IoT-Lab-Minden/cnosh/master/doc/img/wiring_diagram.png) for a larger view.
