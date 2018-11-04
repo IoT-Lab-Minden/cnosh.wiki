@@ -1,0 +1,1 @@
+Here you can see the wiring diagram in fritzing. Click here for a larger view
