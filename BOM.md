@@ -41,4 +41,6 @@ Maße folgen
 - RFID RC522
 - VL53L0X Time-of-Flight sensor
 - Druck-Taster
+- Kippschalter
+- Micro-USB-Buchse
 
