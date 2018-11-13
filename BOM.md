@@ -36,8 +36,9 @@ Maße folgen
 - Diode
 - Widerstand 100Ohm
 - Getriebemotor
-- LCD 1602
-- LCD 1602 Modul
+- LCD 1602 & LCD 1602 Modul
 - Netzteil 12V
 - RFID RC522
-- 4x Füllstandssensor TCRT5000
+- VL53L0X Time-of-Flight sensor
+- Druck-Taster
+
