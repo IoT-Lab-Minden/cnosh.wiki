@@ -43,4 +43,5 @@ Maße folgen
 - Druck-Taster
 - Kippschalter
 - Micro-USB-Buchse
+- Mirco-USB-Kabel
 
