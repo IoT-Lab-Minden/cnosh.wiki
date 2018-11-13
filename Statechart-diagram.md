@@ -1,0 +1,1 @@
+![Statechart](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/StateChart.PNG)
