@@ -1,0 +1,1 @@
+https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/mockups/webinterface_mockup.pdf
