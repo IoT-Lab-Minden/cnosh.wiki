@@ -1,5 +1,5 @@
 **Configuration in JSON-Object**
-```java
+```json
 {
 	"cats": [
 		{
@@ -28,7 +28,7 @@
 ```
 
 **Configuration in ESP32 flashmemory**
-```
+```json
 # Feedingtimes
 "time_1_h": 9,
 "time_1_m": 15,
