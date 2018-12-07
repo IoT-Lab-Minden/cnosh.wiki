@@ -8,6 +8,7 @@
 			"lastfeedingtime": "2019-01-18T16:00:13Z",
 			"extra_amount_size": "M",
 			"extra_amount_number": 3,
+                        "extra_amount_count": 0,
 			"extra_delay": 60
 		}
 	],
