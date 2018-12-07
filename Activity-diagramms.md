@@ -1,3 +1,5 @@
 ![check_fedding](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/check_fedding.png)
-
-Click [here](https://raw.github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/check_fedding.png) for a larger view
+![detect_button_pushed](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/detect_button_pushed.png)
+![detect_unit](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/detect_unit.png)
+![dispend_fooder](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/dispend_fooder.png)
+![show_info_lcd](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/show_info_lcd.png)
