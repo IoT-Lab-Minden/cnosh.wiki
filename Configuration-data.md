@@ -62,4 +62,5 @@
 "lastfeedingtime": "2019-01-18T16:00:13Z"
 "total_amount_time": 150
 "total_amount_extra": 80
+"cnosh_configuration": false
 ```
