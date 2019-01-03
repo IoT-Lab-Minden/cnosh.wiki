@@ -31,8 +31,6 @@ Maße folgen
 | Teil              | Preis |
 | ----------------- | ----- |
 | HT DN90           |       |
-| 2x HT DN50        |       |
-| HT DN50 45° Bogen |       |
 | **Gesamt**        |       |
 
 ### Schrauben u. Kleinteile
