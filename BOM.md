@@ -58,7 +58,7 @@ Maße folgen
 | RFID RC522                    |          |             |
 | VL53L0X Time-of-Flight sensor |          |             |
 | Druck-Taster                  |          |             |
-| Kippschalter                  |          |             |
+| Kippschalter                  |[Aliexpress](https://www.aliexpress.com/item/10Pcs-Lot-16mm-Diameter-Small-Round-Boat-Rocker-Switches-Black-2-Pin-ON-OFF-Rocker-Switch/32473122800.html?spm=a2g0s.9042311.0.0.27e64c4dtSge6E)|             |
 | Micro-USB-Buchse              |          |             |
 | Mirco-USB-Kabel               |          |             |
 | **Gesamt**                    |          |             |
