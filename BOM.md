@@ -39,12 +39,6 @@ Maße folgen
 
 | Teil                              | Preis |
 | --------------------------------- | ----- |
-| 4x M2,5mm * 6mm ISO 7380          |       |
-| 3x M2,5mm * 10mm ISO 7380         |       |
-| 4x M2,5mm * 6mm DIN 934           |       |
-| 4x M2,5mm DIN 1258                |       |
-| 2x Metalwinkel 90mm * 90mm * 40mm |       |
-| Kupplung 8mm - 5mm                |       |
 | **Gesamt**                        |       |
 
 ## Elektronik
