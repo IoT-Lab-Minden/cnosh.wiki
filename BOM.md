@@ -48,7 +48,7 @@ Maße folgen
 | **Gesamt**                        |       |
 
 ## Elektronik
-| Teil                          | Preis DE | Preis China |
+| Teil                          | Link     | Preis       |
 | ----------------------------- | -------- | ----------- |
 | ESP32                         |          |             |
 | Step-Down Wandler 12V - 3,3V  |          |             |
