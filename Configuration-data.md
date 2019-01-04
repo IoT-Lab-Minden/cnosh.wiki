@@ -9,7 +9,8 @@
 			"extra_amount_size": "M",
 			"extra_amount_number": 3,
                         "extra_amount_count": 0,
-			"extra_delay": 60
+			"extra_delay": 60,
+                        "created": 0
 		}
 	],
 	"feedingtimes": {
