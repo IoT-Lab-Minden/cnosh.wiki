@@ -43,19 +43,14 @@
 "time_amount_size": "M"
 
 # Cats
-"cat_1_name": "Balu"
-"cat_1_uid": 21654
-"cat_1_lastfeedingtime": "2019-01-18T16:00:13Z"
-"cat_1_extra_amount_size": "M"
-"cat_1_extra_amount_number": 3 
-"cat_1_extra_delay": 60
-
-"cat_2_name": "Lisa"
-"cat_2_uid": 21654
-"cat_2_lastfeedingtime": "2019-01-18T16:00:13Z"
-"cat_2_extra_amount_size": "M"
-"cat_2_extra_amount_number": 3 
-"cat_2_extra_delay": 60
+"c1_name": "Balu"
+"c1_uid": 21654
+"c1_lastfeedingtime": "2019-01-18T16:00:13Z"
+"c1_extra_amount_size": "M"
+"c1_extra_amount_number": 3 
+"c1_extra_amount_count": 0,
+"c1_extra_delay": 60
+"c1_created": 0
 
 # Statistics
 "startdate": "2019-01-18T16:00:13Z"
