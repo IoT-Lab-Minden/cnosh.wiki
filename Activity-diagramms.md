@@ -1,10 +1,14 @@
-### Check feeding 
-![check_fedding](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/check_fedding.png)
-### Button pressed
-![detect_button_pushed](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/detect_button_pushed.png)
+### Start
+![start](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/start.png)
+### Initialize
+![initialize](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/initialize.png)
+### Check Feeding
+![fedding](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/fedding.png)
+### Button
+![button](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/button.png)
 ### Detect RFID-Unit
-![detect_unit](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/detect_unit.png)
+![detect_rfid](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/detect_rfid.png)
 ### Dispend fooder
-![dispend_fooder](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/dispend_fooder.png)
+![feed](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/feed.png)
 ### Show informations
-![show_info_lcd](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/show_info_lcd.png)
+![print_lcd](https://github.com/IoT-Lab-Minden/cnosh/blob/master/doc/img/activitydiagram/print_lcd.png)
