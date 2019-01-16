@@ -9,7 +9,7 @@
         "c1_extra_amount_number": 3,
         "c1_extra_amount_count": 0,
         "c1_extra_delay": 60,
-        "c1_created": 1,
+        "c1_created": "1",
         "c2_name": "Lisa",
         "c2_uid": "654321",
         "c2_lastfeedingtime": "2019-01-18T16:00:13Z",
@@ -17,7 +17,7 @@
         "c2_extra_amount_number": 2,
         "c2_extra_amount_count": 0,
         "c2_extra_delay": 30,
-        "c2_created": 1,
+        "c2_created": "1",
         "c3_name": "",
         "c3_uid": 0,
         "c3_lastfeedingtime": "",
@@ -25,7 +25,7 @@
         "c3_extra_amount_number": 0,
         "c3_extra_amount_count": 0,
         "c3_extra_delay": 0,
-        "c3_created": 0
+        "c3_created": "0"
     },
     "feedingtimes": {
         "time_1_h": 9,
